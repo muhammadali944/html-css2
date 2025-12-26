@@ -1,0 +1,71 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+body{
+  margin: 0;
+  background-color:white
+}
+.top{
+  background-color:rgb(164, 75, 248);
+  padding: 30px;
+}
+.navbar{
+  height: 50px;
+  width: auto;
+  background-color:white;
+border: 2px solid black;
+border-radius: 20px;
+margin: 0;
+}
+.logo{
+  /*background-color: blueviolet;*/
+  font-size:30px ;
+  color: green;
+  margin-right: 550px;
+}
+a{
+  margin: 15px;
+}
+button{
+  color: white;
+  background-color: rgb(232, 181, 88);
+  height: 40px;
+  width: 100px;
+  border-radius: 10px;
+  border-color: rgb(164, 75, 248);;
+}
+.hero{
+  text-align: center;
+  background-color: rgb(164, 75, 248);
+  height: 300px;
+}
+.features{
+   display: flex;
+   background-color: white;
+   height: 300px;
+  
+}
+.feature-card{
+  height: 120px;
+  width: 150px;
+  border: 2px solid white;
+  margin: 20px;
+  padding: 20px;
+  margin-left: 220px;
+  margin-top: -25px;
+  background-color: white;
+  border-radius: 10%;
+  text-align: center;
+}
+.discussion{
+  text-align: right;
+  background-color: white;
+  height: 1px;
+  width: auto;
+  margin-right: 100px;
+}
+.end{
+  text-align: left;
+margin-left: 200px;
+}
